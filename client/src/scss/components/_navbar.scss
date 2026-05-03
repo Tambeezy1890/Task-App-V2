@@ -1,0 +1,42 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    button {
+        padding: 5px;
+        color: white;
+        border-radius: 10px;
+    }
+
+    .auth-btns {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        width: 100%;
+
+    }
+
+    .auth-btns button {
+        transition:
+            opacity 0.8s ease-in-out 0.5s,
+            transform 0.3s ease-in-out;
+    }
+
+    .auth-btns button:hover {
+        opacity: 0.7;
+        transform: scale(1.2);
+    }
+
+    .logout-btn {
+        background-color: red;
+
+    }
+
+    .signup-btn {
+        background-color: blue;
+    }
+
+    .login-btn {
+        background-color: grey;
+    }
+}

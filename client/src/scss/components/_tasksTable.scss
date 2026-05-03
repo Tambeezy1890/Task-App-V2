@@ -1,0 +1,115 @@
+.task-table {
+  display: flex;
+  max-width: 100%;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.task-card {
+  width: 50%;
+  max-width: 500px;
+  padding: 1.5rem;
+  border-radius: 12px;
+  position: relative;
+  background: rgba(20, 0, 40, 0.9);
+  border: 1px solid rgba(0, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+  }
+}
+
+.task-title h3 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: #ff4dff;
+  text-shadow: 0 0 6px #ff4dff;
+}
+
+.task-body {
+  margin: 0.8rem 0;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.task-meta span {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Priority colors */
+.priority.low {
+  background: rgba(0, 255, 100, 0.2);
+  color: #00ff88;
+}
+
+.priority.medium {
+  background: rgba(255, 200, 0, 0.2);
+  color: #ffc107;
+}
+
+.priority.high {
+  background: rgba(255, 0, 100, 0.2);
+  color: #ff4d6d;
+}
+
+/* Status colors */
+
+.status.todo {
+  background: rgba(0, 150, 255, 0.2);
+  color: #4dabf7;
+}
+
+
+.status.in-progress {
+  background: rgba(255, 165, 0, 0.2);
+  color: orange;
+}
+
+.status.completed {
+  background: rgba(0, 255, 150, 0.2);
+  color: #00ffa2;
+}
+
+/* Due date */
+.due-date {
+  background: rgba(200, 200, 200, 0.1);
+  color: #ccc;
+}
+.task-grid{
+  width: 100%;
+}
+.task-delete {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  background: rgba(255, 0, 0, 0.538);
+  border: 1px solid rgba(255, 0, 100, 0.4);
+  color: #ff4d6d;
+
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+
+  font-size: 0.7rem;
+
+  transition: 0.2s;
+
+  &:hover {
+    background: rgba(255, 0, 100, 0.2);
+    box-shadow: 0 0 10px #ff4d6d;
+  }
+}
